@@ -1,0 +1,134 @@
+/* =========================
+   FOOTER
+========================= */
+
+.footer-section {
+    background-color: #111827;
+    color: #d1d5db;
+}
+
+.footer-brand {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-brand i {
+    color: #dc3545;
+    margin-right: 8px;
+}
+
+.footer-description {
+    max-width: 350px;
+    line-height: 1.8;
+    color: #9ca3af;
+}
+
+.footer-section h5 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #dc3545;
+    padding-left: 5px;
+}
+
+.footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #9ca3af;
+}
+
+.footer-contact i {
+    color: #dc3545;
+    font-size: 17px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #374151;
+    border-radius: 50%;
+
+    color: #d1d5db;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #374151;
+    padding: 20px 0;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.footer-bottom a {
+    color: #9ca3af;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.footer-bottom a:hover {
+    color: #dc3545;
+}
+
+@media (max-width: 767px) {
+    .footer-bottom {
+        text-align: center;
+    }
+
+    .footer-bottom .text-md-end {
+        text-align: center !important;
+        margin-top: 10px;
+    }
+
+    .footer-bottom a {
+        margin: 0 8px;
+    }
+}
